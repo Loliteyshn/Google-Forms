@@ -1,0 +1,77 @@
+.formContainer {
+    max-width: 700px;
+    min-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+
+.formTitle {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.formDescription {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #5a5a5a;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.questionText {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+
+.inputText {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.inputText:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.optionsList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.optionItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.optionInput {
+    cursor: pointer;
+}
+
+.submitButton {
+    padding: 10px 16px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submitButton:hover {
+    background-color: #0056b3;
+}

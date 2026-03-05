@@ -1,0 +1,24 @@
+{
+  "name": "google-forms-lite-clone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run dev --prefix server\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Loliteyshn/Google-Forms-lite-clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Loliteyshn/Google-Forms-lite-clone/issues"
+  },
+  "homepage": "https://github.com/Loliteyshn/Google-Forms-lite-clone#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

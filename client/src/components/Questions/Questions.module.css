@@ -1,0 +1,100 @@
+/* Questions.module.css */
+
+.questionCard {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.questionHeader {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.questionHeader input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.questionHeader select {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    background-color: white;
+}
+
+.questionHeader button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #ff4d4f;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.questionHeader button:hover {
+    background-color: #d9363e;
+}
+
+.optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.optionItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.optionItem input[type="text"] {
+    flex: 1;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.optionItem button {
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: none;
+    background-color: #ff7875;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.optionItem button:hover {
+    background-color: #d9363e;
+}
+
+.addOptionBtn {
+    margin-top: 8px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #0077ff;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.addOptionBtn:hover {
+    background-color: #005fcc;
+}
